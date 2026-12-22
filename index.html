@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Atharva Phadnis">
+  <meta name="description" content="A simple explanation of why humans dream. Built with plain HTML, CSS and JavaScript, using hand-drawn SVGs and real photographs.">
+  <title>Why Do Humans Dream? — a simple explanation</title>
+  <link rel="icon" href="img/brain.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ top bar ============ -->
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <img src="img/brain.svg" alt="" class="brand-icon">
+        <span>dream<b>lab</b>.zzz</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="open menu">&#9776;</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#question">The question</a>
+        <a href="#sleep">What is sleep?</a>
+        <a href="#frankenstein">Frankenstein</a>
+        <a href="#who">Who writes it?</a>
+        <a href="#lab">Night lab</a>
+        <a href="#mindmap">Mind map</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ hero ============ -->
+  <header class="hero" id="top">
+    <div class="hero-lights" id="heroLights" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="pill reveal">a science communication website &middot; pure html / css / js</span>
+      <h1 class="reveal">Why do <span class="hl">humans</span><br>dream?</h1>
+      <p class="hero-sub reveal">
+        Every night, while you lie completely still, your brain turns into a movie studio.
+        It scripts <b>4&ndash;6 stories</b> you never planned, casts people you never invited,
+        and then destroys almost every copy before breakfast. You don&rsquo;t get to decide
+        <em>whether</em> you dream &mdash; only whether you catch one. So what is the studio
+        actually doing in there?
+      </p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-main" href="#question">Start reading &darr;</a>
+        <a class="btn btn-ghost" href="#mindmap">Skip to mind map</a>
+      </div>
+      <p class="hero-credit reveal">made by <b>Atharva Phadnis</b> &middot; all photos are real photographs, none are AI-generated</p>
+    </div>
+    <a href="#question" class="scroll-hint" aria-hidden="true">&darr;</a>
+  </header>
+
+  <main>
+
+  <!-- ============ the big question ============ -->
+  <section class="section" id="question">
+    <h2 class="reveal">1. The big question</h2>
+    <p class="lead reveal">
+      People argue about what dreams <em>mean</em>, but the stranger question hides underneath:
+      why does a sleeping brain bother to make movies at all? Nobody is watching. No homework is due.
+      And yet every night, without asking you, the brain builds worlds, risks, faces and feelings
+      out of nothing but itself. Before the fun part, three facts everyone should keep in their head.
+    </p>
+
+    <div class="card-grid">
+      <div class="card reveal">
+        <img src="img/moon.svg" alt="a sleepy crescent moon" class="card-icon">
+        <h3>You dream every night</h3>
+        <p>
+          Sleep is a repeating loop of stages, and the loop runs <b>4&ndash;6 times</b> per night.
+          Even people who swear they &ldquo;never dream&rdquo; do &mdash; wake them at the right moment
+          and they report a story about 8 times out of 10.
+        </p>
+      </div>
+      <div class="card reveal">
+        <img src="img/vanish.svg" alt="a dream cloud dissolving into dots" class="card-icon">
+        <h3>95% never survive till breakfast</h3>
+        <p>
+          Within ten minutes of waking, most of the movie is gone; sleep researchers put the
+          forgetting at roughly <b>95%</b>. It is not that you didn&rsquo;t dream &mdash;
+          it is that the brain never filed the recording.
+        </p>
+      </div>
+      <div class="card reveal">
+        <img src="img/eye.svg" alt="a closed eye with the eyeball darting underneath" class="card-icon">
+        <h3>The dream state is called REM</h3>
+        <p>
+          During <b>REM sleep</b> your eyes dart around under closed lids while every muscle is
+          switched off. Your most vivid, story-like dreams happen here &mdash; safely paralyzed,
+          so you can&rsquo;t act any of them out.
+        </p>
+      </div>
+    </div>
+
+    <p class="reveal">
+      One honest nuance before we continue: dreams also happen outside REM, in ordinary deep-ish sleep,
+      but those feel more like boring thoughts than movies (&ldquo;I was just&hellip; doing paperwork&rdquo;).
+      The movie-grade dreams come from REM, so REM is where the whole mystery lives. There is a video
+      at the bottom that explains everything in under 12 minutes.
+    </p>
+  </section>
+
+  <!-- ============ what is sleep ============ -->
+  <section class="section section-alt" id="sleep">
+    <h2 class="reveal">2. First, what even is sleep?</h2>
+    <p class="lead reveal">
+      The obvious answer &mdash; &ldquo;the brain switches off&rdquo; &mdash; is exactly wrong.
+      Sleep is not one flat state. It is a <b>parade of different brain states</b>, marching in a fixed order.
+    </p>
+
+    <figure class="fig reveal">
+      <div class="fig-grid">
+        <figure class="fig-photo">
+          <img src="img/photo-sleep.jpg" alt="A real photograph of a quiet bedroom at night">
+          <figcaption>to you from outside: one quiet bedroom at 3 a.m.</figcaption>
+        </figure>
+        <figure class="fig-photo">
+          <img src="img/photo-brain.jpg" alt="A real photograph of a sleep study with EEG electrodes">
+          <figcaption>to the electrodes: a whole concert of brain states</figcaption>
+        </figure>
+      </div>
+      <figcaption class="fig-caption">same night, two views &mdash; real photographs, not AI-generated</figcaption>
+    </figure>
+
+    <p class="reveal">
+      One &ldquo;lap&rdquo; of the parade is called a <b>sleep cycle</b>, and it lasts about
+      <b>90 minutes</b>. You float down through light sleep (N1), proper sleep (N2), then the deepest
+      basement (N3, where you are hardest to wake) &mdash; and then something bizarre happens: instead of
+      coming up for air, you shoot back up into a stage that looks almost awake. The eyes start darting.
+      The brain lights up like daytime. Breathing and heart rate go ragged. The muscles, though, are
+      switched <em>off</em> completely, from the neck down.
+    </p>
+    <p class="reveal">
+      That darting-eyed stage is REM sleep &mdash; <b>Rapid Eye Movement</b> &mdash; and science only found
+      it in <b>1953</b>, when Eugene Aserinsky and Nathaniel Kleitman noticed the odd eye flickers in
+      sleeping infants and adults, and then woke people up during them. Woken during REM, about
+      <b>8 out of 10</b> people reported a vivid, story-like dream. Woken from deep non-REM, far fewer did.
+      That one experiment is the reason we know dreaming has an address in the brain.
+    </p>
+    <blockquote class="reveal">
+      A dream, in the end, is <b>perception and emotion with the outside world switched off</b>:
+      your senses stop reporting, but the brain keeps building a world anyway.
+    </blockquote>
+    <p class="reveal">
+      So the machinery exists and runs every single night. Now the real question: what is it
+      <em>for</em>? The best way to ask that question is a true story from 1816.
+    </p>
+  </section>
+
+  <!-- ============ frankenstein ============ -->
+  <section class="section" id="frankenstein">
+    <h2 class="reveal">3. The dream that wrote a novel</h2>
+    <p class="lead reveal">
+      In June 1816, an 18-year-old named Mary Godwin (later Mary Shelley) sat in a villa by Lake Geneva
+      during the gloomiest summer in living memory &mdash; ash from a volcano on the other side of the
+      planet had cooled the whole world. Inside, Lord Byron proposed a contest: <b>everyone writes a
+      ghost story.</b>
+    </p>
+
+    <figure class="fig fig-narrow reveal">
+      <img src="img/frankenstein.svg" alt="Drawing of the creature from Frankenstein sitting up while lightning flashes outside the window">
+      <figcaption>the waking dream, as she described it in 1831: the pale student kneeling beside the thing he had put together</figcaption>
+    </figure>
+
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step-num">step 1</span>
+        <h3>She had nothing. For days.</h3>
+        <p>
+          Mary Shelley later wrote that she felt the pressure of the contest &ldquo;daily&rdquo; but had
+          no story at all. The others produced tales; she produced zero. While the others talked, she
+          listened to conversations about experiments on reanimating dead matter &mdash; and went to bed
+          with all of it still circling.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">step 2</span>
+        <h3>Then her brain delivered</h3>
+        <p>
+          She did not fall asleep and daydream it. In her own words, she saw it with closed eyes
+          as a <b>&ldquo;waking dream&rdquo;</b>: a pale student kneeling beside the thing he had
+          assembled &mdash; and the thing stirring. She described the exact image, the fear, even the
+          feeling that it <em>must</em> be a story.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">step 3</span>
+        <h3>&ldquo;On the morrow I announced&hellip;&rdquo;</h3>
+        <p>
+          In the morning she announced she had a story. It became <b>Frankenstein</b> (published 1818),
+          one of the most influential novels ever written &mdash; and it started as a scene her brain
+          screened for an audience of one, in the dark, in about a minute.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">step 4</span>
+        <h3>The uncomfortable question</h3>
+        <p>
+          Here is what should bother you. Mary did not <em>choose</em> that scene. Nobody pitched it to
+          her. Her brain invented a complete, original, emotionally terrifying story-idea overnight and
+          handed it over like a delivery. So the question is not &ldquo;do dreams produce things?&rdquo;
+          &mdash; they demonstrably do. The question is <b>who in there is writing them, and why.</b>
+        </p>
+      </div>
+    </div>
+
+    <p class="reveal">
+      Science has three serious answers to that question. They are not enemies &mdash; most sleep
+      researchers today think several of them are true at once, for different dreams, in different
+      mixes. Notice, by the way, how each theory secretly answers a different Mary: where did the
+      <em>material</em> come from, where did the <em>fear</em> come from, and where did the
+      <em>story-ness</em> come from?
+    </p>
+  </section>
+
+  <!-- ============ who writes it ============ -->
+  <section class="section section-alt" id="who">
+    <h2 class="reveal">4. So who writes the story? Three suspects.</h2>
+    <p class="lead reveal">
+      Suspect one handles the material, suspect two handles the emotions, suspect three handles
+      the storytelling itself. Put together, they cover a suspicious amount of the evidence.
+    </p>
+
+    <figure class="fig reveal">
+      <img src="img/dream-factory.svg" alt="Drawing of a brain in a director's chair turning yesterday's memory strips into a dream cloud">
+      <figcaption>the night shift: yesterday goes in one side, a dream comes out the other &mdash; no editor present</figcaption>
+    </figure>
+
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step-num">suspect 1</span>
+        <h3>The memory janitor</h3>
+        <p>
+          While you sleep, the brain replays what happened during the day, files what matters into
+          long-term storage and lets the junk fade. In 2001, researchers at MIT watched sleeping rats
+          replay the exact patterns of a maze they had run that day &mdash; <b>inside their dreams</b>
+          (Louie &amp; Wilson, <i>Neuron</i>). Your dreams are stuffed with yesterday&rsquo;s people,
+          places and worries for the same reason a filing cabinet is stuffed with today&rsquo;s mail:
+          <b>dreaming may be what filing feels like from inside.</b>
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">suspect 2</span>
+        <h3>The flight simulator</h3>
+        <p>
+          Being chased, falling, unprepared, losing someone &mdash; these show up in dreams of every
+          culture and every age, far more often than they happen in real life. The psychologist Antti
+          Revonsuo (2000) argued this is the point: <b>REM sleep is a simulator for rehearsing threats
+          with zero risk.</b> A brain that practices emergencies at night handles them better by day,
+          which is exactly what nightmares look like if you take them seriously.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">suspect 3</span>
+        <h3>The story machine</h3>
+        <p>
+          In 1977, Hobson &amp; McCarley noticed that during REM the brainstem fires wild bursts of
+          random activation, and the cortex &mdash; the part that makes sense of everything &mdash;
+          gets flooded with noise and simply <b>weaves a story around it</b>. They called it
+          activation-synthesis. It explains dreams&rsquo; trademark weirdness: the story is real-time
+          improvisation over signals that make no sense.
+        </p>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">the cameo</span>
+        <h3>&hellip;and the man who started it all</h3>
+        <p>
+          In 1900, Sigmund Freud argued dreams were disguised wishes and published
+          <i>The Interpretation of Dreams</i>. Most of his specific claims didn&rsquo;t survive modern
+          testing &mdash; but he forced the world to take dreams seriously as something the mind
+          <em>produces</em> rather than receives. Every theory above is, in a way, working on his question.
+        </p>
+      </div>
+    </div>
+
+    <figure class="fig reveal">
+      <div class="fig-grid">
+        <figure class="fig-photo">
+          <img src="img/photo-freud.jpg" alt="A real black-and-white photograph of Sigmund Freud">
+          <figcaption>Freud (1900): dreams are wishes &mdash; the question was right</figcaption>
+        </figure>
+        <figure class="fig-photo">
+          <img src="img/photo-cat.jpg" alt="A real photograph of a sleeping cat twitching">
+          <figcaption>REM is ancient: cats twitch and dream too &mdash; we just found out rats replay mazes</figcaption>
+        </figure>
+      </div>
+      <figcaption class="fig-caption">real photographs &mdash; Freud&rsquo;s theory vs. everyone&rsquo;s cat</figcaption>
+    </figure>
+
+    <p class="reveal">
+      So the most honest current answer reads like this: your brain spends the night <b>replaying and
+      filing yesterday</b> (suspect 1), in a state where <b>ancient alarm circuits are wide awake</b>
+      (suspect 2), while a tireless storytelling machine <b>improvises a narrative over the whole
+      storm</b> (suspect 3). Mary Shelley&rsquo;s brain had spent days thinking about reanimation
+      experiments &mdash; material &mdash; in a worried, spooky mood &mdash; simulator &mdash; and
+      assembled it into a perfect scene &mdash; story machine.
+    </p>
+    <blockquote class="reveal">
+      A dream may be your brain&rsquo;s rehearsal for the worst day of your life &mdash;
+      performed safely, in paralysis, while you sleep.
+    </blockquote>
+  </section>
+
+  <!-- ============ formula + lab ============ -->
+  <section class="section" id="lab">
+    <h2 class="reveal">5. One small rhythm, zero hand-waving</h2>
+    <p class="lead reveal">
+      All of the theories above run on one simple clock. The night is not a solid block of sleep &mdash;
+      it is <b>4&ndash;6 laps of a 90-minute cycle</b>, and the mix inside each lap changes in a very
+      predictable way.
+    </p>
+
+    <figure class="fig reveal">
+      <img src="img/night-graph.svg" alt="Hand-drawn hypnogram of one night: deep sleep early, REM periods growing longer toward morning">
+      <figcaption>one real night, drawn from above &mdash; the yellow REM bars grow longer as morning approaches</figcaption>
+    </figure>
+
+    <div class="formula-box reveal">
+      <p class="formula">1 night &asymp; 4&ndash;6 cycles &times; 90 min</p>
+      <p class="formula-notes">
+        deep sleep per cycle: <b>shrinks</b> (front-loaded &mdash; cycle 1 is the deepest) &middot;
+        REM per cycle: <b>grows</b> (&asymp; 8, 16, 24, 32, 40&hellip; minutes) &middot;
+        waking during late REM &rarr; you remember the dream
+      </p>
+    </div>
+
+    <p class="reveal">
+      Read the pattern and half of dream folklore collapses into sense. This is why a short night is
+      <b>deep-sleep rich</b> but dream-poor (you kept only the early cycles), and why sleeping in on
+      Sunday feels <b>movie-rich</b> (you kept the late cycles, which are stuffed with REM). It also
+      explains the weirdest everyday fact about dreams: they didn&rsquo;t fail to happen &mdash; the
+      recording just never got saved.
+    </p>
+    <blockquote class="reveal">
+      Wake someone from a late-night REM cycle and they will tell you a story;
+      wake them from deep sleep and they will tell you nothing. Same night, same bed.
+    </blockquote>
+
+    <div class="lab reveal">
+      <h3>Try it yourself: run the night</h3>
+      <p class="lab-hint">
+        Choose how long you stay in bed, then hit sleep. The strip below plays your night:
+        grey = light sleep, indigo = deep sleep, gold = REM (the dreaming part). Watch which laps
+        your dreams live in.
+      </p>
+      <div class="lab-track" id="labTrack">
+        <div class="lab-lane">
+          <div class="lab-strip" id="labStrip"></div>
+          <span class="lab-runner lab-sleeper" id="labSleeper">&#128564;</span>
+        </div>
+      </div>
+      <div class="lab-controls">
+        <label for="labSpeed">Time in bed: <b id="labSpeedLabel">7 h</b></label>
+        <input type="range" id="labSpeed" min="1" max="9" step="1" value="7">
+        <button class="btn btn-main" id="labLaunch">Sleep!</button>
+        <button class="btn btn-ghost" id="labReset">Wake up</button>
+      </div>
+      <div class="lab-readout">
+        <div><span class="readout-num" id="labCycles">4</span> <span class="readout-cap">full 90-min<br>cycles completed</span></div>
+        <div><span class="readout-num" id="labRem">107</span> <span class="readout-cap">minutes of REM<br>(dream time)</span></div>
+        <div><span class="readout-num" id="labRecall">75%</span><span class="readout-cap">chance you remember<br>a dream this night</span></div>
+      </div>
+      <p class="lab-note" id="labNote">
+        Fun fact: even the shortest night still gets you dreaming &mdash; every cycle ends in a little REM.
+        Want to catch yours? Keep a notebook by the bed and write <em>before</em> checking your phone;
+        memories of dreams decay within minutes. (Numbers above are rough averages &mdash; every brain mixes its own night.)
+      </p>
+    </div>
+
+    <figure class="fig fig-narrow reveal">
+      <img src="img/photo-journal.jpg" alt="A real photograph of a hand writing in a notebook">
+      <figcaption>the most effective dream-catch ever invented: paper, a pen, and writing before the phone</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ mind map ============ -->
+  <section class="section section-alt" id="mindmap">
+    <h2 class="reveal">6. The whole idea as a mind map</h2>
+    <p class="lead reveal">
+      If you only remember one thing from this page, make it this map. Click a branch to fold or unfold it.
+    </p>
+    <div class="mindmap reveal" id="mindmapRoot" aria-label="interactive mind map"></div>
+    <p class="mm-tip reveal">
+      tip: the little numbers in grey show which section of this page explains that branch.
+    </p>
+  </section>
+
+  <!-- ============ video ============ -->
+  <section class="section" id="video">
+    <h2 class="reveal">7. Watch it, then sleep on it</h2>
+    <p class="lead reveal">
+      This video from Be Smart is the tour that ties the whole page together &mdash; REM, the theories,
+      and the parts of dreaming science still nobody agrees on. If reading is not your thing today,
+      just watch this.
+    </p>
+    <div class="video-frame reveal">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/XK4yjmApcHo"
+        title="The Strange Science of Why We Dream — Be Smart"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="video-note reveal">
+      (needs internet to load &mdash; the rest of this page works fully offline)
+    </p>
+  </section>
+
+  <!-- ============ quiz ============ -->
+  <section class="section section-alt" id="quiz">
+    <h2 class="reveal">8. Prove you understood it</h2>
+    <p class="lead reveal">
+      Five quick questions. No grades, no login, no tricks &mdash; just you and the movie studio in your head.
+    </p>
+    <div class="quiz" id="quizRoot"></div>
+    <div class="quiz-result" id="quizResult" hidden>
+      <p class="quiz-score">Score: <b id="quizScore">0</b> / 5</p>
+      <p id="quizVerdict"></p>
+      <button class="btn btn-ghost" id="quizRetry">Try again</button>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============ footer ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col footer-about">
+        <img src="img/brain.svg" alt="" class="brand-icon">
+        <p>
+          <b>dream<b>lab</b>.zzz</b> &mdash; a one-page explanation of why humans dream, written in
+          simple English, with zero frameworks and zero build tools. Just html, css and javascript,
+          the way I like it. No AI-generated images were used: the drawings are hand-made SVGs and
+          the photos are real photographs from the web.
+        </p>
+        <p class="signature">hand-coded by <b>Atharva Phadnis</b> &#183; for a science communication project</p>
+      </div>
+      <div class="footer-col">
+        <h4>sources</h4>
+        <ul>
+          <li>E. Aserinsky &amp; N. Kleitman, <i>Regularly Occurring Periods of Eye Motility&hellip; During Sleep</i>, Science <b>118</b>, 273&ndash;274 (1953) &mdash; the REM discovery</li>
+          <li>J. A. Hobson &amp; R. W. McCarley, <i>The Brain as a Dream State Generator</i>, Am. J. Psychiatry <b>134</b>, 1335&ndash;1348 (1977) &mdash; activation-synthesis</li>
+          <li>A. Revonsuo, <i>The Reinterpretation of Dreams</i>, Behavioral &amp; Brain Sciences <b>23</b> (2000) &mdash; threat simulation</li>
+          <li>K. Louie &amp; M. A. Wilson, <i>Temporally Structured Replay of Awake Experience during REM Sleep</i>, Neuron <b>29</b>, 145&ndash;156 (2001)</li>
+          <li>S. Freud, <i>The Interpretation of Dreams</i> (1900) &middot; M. Shelley&rsquo;s 1831 introduction to <i>Frankenstein</i> (the June 1816 story)</li>
+          <li>Video: <a href="https://www.youtube.com/watch?v=XK4yjmApcHo" target="_blank" rel="noopener">&ldquo;The Strange Science of Why We Dream&rdquo; (Be Smart, YouTube)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>on this page</h4>
+        <ul>
+          <li><a href="#question">The big question</a></li>
+          <li><a href="#sleep">What is sleep?</a></li>
+          <li><a href="#frankenstein">The dream that wrote a novel</a></li>
+          <li><a href="#who">Three suspects</a></li>
+          <li><a href="#lab">Night lab</a></li>
+          <li><a href="#mindmap">Mind map</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; <span id="year"></span> Atharva Phadnis &middot; you dream every night, and neither should you stop noticing</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="back to top">&uarr;</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/mindmap.js"></script>
+  <script src="js/lab.js"></script>
+</body>
+</html>
