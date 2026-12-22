@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- a dream cloud dissolving into dots — "95% never survive till breakfast" -->
+  <g>
+    <animate attributeName="opacity" values="1;.75;1" dur="3s" repeatCount="indefinite"/>
+    <!-- the cloud -->
+    <path d="M22 52 Q14 52 14 42 Q14 32 26 32 Q28 20 42 20 Q52 12 64 18 Q78 14 84 26 Q96 28 94 40 Q104 44 98 54 Q92 62 80 58 L26 58 Q20 58 22 52 Z"
+          fill="#ffffff" stroke="#21242b" stroke-width="4" stroke-linejoin="round"/>
+    <!-- inside: a tiny moon and star that will be forgotten -->
+    <path d="M44 44 A9 9 0 1 0 52 28 A8 8 0 0 1 44 44" fill="#ffb703" stroke="#21242b" stroke-width="2.5"/>
+    <g transform="translate(70 38)" fill="#e0a004">
+      <path d="M0 -5 L1.5 -1.5 L5 0 L1.5 1.5 L0 5 L-1.5 1.5 L-5 0 L-1.5 -1.5 Z"/>
+    </g>
+  </g>
+
+  <!-- trailing bubbles, forgetting from right to left -->
+  <circle cx="106" cy="62" r="5" fill="#e4e7ec" stroke="#b7bdc9" stroke-width="2">
+    <animate attributeName="opacity" values="1;0;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="104" cy="74" r="3.5" fill="#e4e7ec" stroke="#b7bdc9" stroke-width="2">
+    <animate attributeName="opacity" values="1;0;1" dur="2.4s" begin="-0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="101" cy="86" r="2.5" fill="#e4e7ec" stroke="#b7bdc9" stroke-width="2">
+    <animate attributeName="opacity" values="1;0;1" dur="2.4s" begin="-1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="97" cy="97" r="1.8" fill="#dfe3ea" stroke="#b7bdc9" stroke-width="1.5">
+    <animate attributeName="opacity" values="1;0;1" dur="2.4s" begin="-1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- a little clock that is eating the memory -->
+  <g transform="translate(20 92)">
+    <circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#21242b" stroke-width="3.5"/>
+    <line x1="0" y1="0" x2="0" y2="-9" stroke="#21242b" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="0" x2="7" y2="4" stroke="#d64545" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="2" fill="#21242b"/>
+  </g>
+  <text x="14" y="118" font-family="Arial, sans-serif" font-size="10" fill="#9aa3ad" font-style="italic">gone in 10 min</text>
+</svg>

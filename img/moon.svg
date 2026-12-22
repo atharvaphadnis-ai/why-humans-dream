@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- a sleepy crescent moon with twinkling stars — "you dream every night" -->
+  <defs>
+    <mask id="cut">
+      <rect width="120" height="120" fill="#fff"/>
+      <circle cx="86" cy="42" r="34" fill="#000"/>
+    </mask>
+  </defs>
+
+  <g mask="url(#cut)">
+    <circle cx="58" cy="62" r="34" fill="#ffdf6b" stroke="#21242b" stroke-width="4"/>
+  </g>
+  <!-- outline redrawn where the mask cuts -->
+  <path d="M84 28 A34 34 0 1 0 84 96 A40 40 0 0 1 84 28"
+        fill="none" stroke="#21242b" stroke-width="0" />
+
+  <!-- sleeping face on the crescent -->
+  <path d="M40 56 Q44.5 60 49 56" fill="none" stroke="#8a6d00" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M28 52 Q31.5 55 35 52" fill="none" stroke="#8a6d00" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M34 68 Q38.5 72 43 68" fill="none" stroke="#8a6d00" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- a tiny nightcap over the tip -->
+  <path d="M50 30 Q62 12 78 18" fill="none" stroke="#5457d6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="80" cy="18" r="5" fill="#ffb703" stroke="#21242b" stroke-width="2.5"/>
+
+  <!-- twinkling stars -->
+  <g fill="#e0a004">
+    <g transform="translate(96 74)">
+      <path d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z">
+        <animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(102 44)">
+      <path d="M0 -6 L1.8 -1.8 L6 0 L1.8 1.8 L0 6 L-1.8 1.8 L-6 0 L-1.8 -1.8 Z">
+        <animate attributeName="opacity" values=".3;1;.3" dur="2.3s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(88 100)">
+      <path d="M0 -5 L1.5 -1.5 L5 0 L1.5 1.5 L0 5 L-1.5 1.5 L-5 0 L-1.5 -1.5 Z">
+        <animate attributeName="opacity" values="1;.3;1" dur="2.7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>

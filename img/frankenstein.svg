@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <!-- the June 1816 waking dream: the creature stirs, lightning outside -->
+  <!-- window with flashing lightning -->
+  <rect x="150" y="18" width="72" height="58" rx="6" fill="#2c3050" stroke="#21242b" stroke-width="4"/>
+  <line x1="186" y1="18" x2="186" y2="76" stroke="#21242b" stroke-width="4"/>
+  <line x1="150" y1="47" x2="222" y2="47" stroke="#21242b" stroke-width="4"/>
+  <path d="M176 26 L168 44 L176 44 L170 58" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0;.05;.12;.2;.3" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- the slab / workbench -->
+  <rect x="20" y="112" width="200" height="16" rx="5" fill="#c9d2df" stroke="#21242b" stroke-width="4"/>
+  <line x1="40" y1="128" x2="40" y2="146" stroke="#21242b" stroke-width="4"/>
+  <line x1="200" y1="128" x2="200" y2="146" stroke="#21242b" stroke-width="4"/>
+
+  <!-- the creature, sitting up -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 90 108; 2 90 108; 0 90 108; -2 90 108; 0 90 108" dur="3s" repeatCount="indefinite"/>
+    <!-- torso -->
+    <rect x="58" y="78" width="64" height="36" rx="12" fill="#5d6572" stroke="#21242b" stroke-width="4"/>
+    <!-- head: flat top, green -->
+    <path d="M62 48 Q62 30 90 30 Q118 30 118 48 L118 62 Q118 70 110 70 L70 70 Q62 70 62 62 Z"
+          fill="#9ac27a" stroke="#21242b" stroke-width="4"/>
+    <!-- hair line -->
+    <path d="M62 40 Q90 34 118 40" fill="none" stroke="#21242b" stroke-width="3"/>
+    <!-- stitches across the forehead -->
+    <g stroke="#21242b" stroke-width="2.4" stroke-linecap="round">
+      <line x1="74" y1="44" x2="80" y2="50"/>
+      <line x1="82" y1="44" x2="88" y2="50"/>
+      <line x1="90" y1="44" x2="96" y2="50"/>
+    </g>
+    <!-- wide awake eyes -->
+    <circle cx="78" cy="58" r="4.5" fill="#21242b"/>
+    <circle cx="102" cy="58" r="4.5" fill="#21242b">
+      <animate attributeName="ry" values="4.5;1;4.5" keyTimes="0;.5;1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- straight unsure mouth -->
+    <line x1="80" y1="65" x2="100" y2="65" stroke="#21242b" stroke-width="3" stroke-linecap="round"/>
+    <!-- neck bolts -->
+    <line x1="58" y1="72" x2="50" y2="72" stroke="#21242b" stroke-width="4"/>
+    <circle cx="48" cy="72" r="4.5" fill="#8a92a3" stroke="#21242b" stroke-width="3"/>
+    <line x1="122" y1="72" x2="130" y2="72" stroke="#21242b" stroke-width="4"/>
+    <circle cx="132" cy="72" r="4.5" fill="#8a92a3" stroke="#21242b" stroke-width="3"/>
+  </g>
+
+  <!-- a spark from the bolts -->
+  <g fill="#ffb703">
+    <path d="M44 64 L46 58 L48 64 L46 64 Z">
+      <animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M134 62 L136 56 L138 62 L136 62 Z">
+      <animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="-.9s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

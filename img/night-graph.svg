@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210">
+  <!-- one night from above: a hand-drawn hypnogram.
+       deep sleep early and shrinking, REM (gold) growing toward morning -->
+  <g font-family="Arial, sans-serif">
+
+    <!-- stage labels -->
+    <text x="8"  y="36"  font-size="11" fill="#5d6572">REM</text>
+    <text x="8"  y="86"  font-size="11" fill="#5d6572">N1 / N2</text>
+    <text x="8"  y="136" font-size="11" fill="#5d6572">N3 deep</text>
+
+    <!-- guide lines -->
+    <g stroke="#e4e7ec" stroke-width="1.5" stroke-dasharray="4 5">
+      <line x1="52" y1="32" x2="404" y2="32"/>
+      <line x1="52" y1="82" x2="404" y2="82"/>
+      <line x1="52" y1="132" x2="404" y2="132"/>
+    </g>
+
+    <!-- the hypnogram: a stepped line across the whole night -->
+    <!-- grey = light/deep sleep, gold = REM, growing each cycle -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- cycle 1: deep, short REM -->
+      <path d="M52 132 H86 V82 H116 V132 H150 V82 H158" stroke="#8a92a3" stroke-width="4"/>
+      <path d="M158 82 H162" stroke="#ffb703" stroke-width="5"/>
+      <!-- cycle 2 -->
+      <path d="M162 82 V132 H206 V82 H216" stroke="#8a92a3" stroke-width="4"/>
+      <path d="M216 82 H230" stroke="#ffb703" stroke-width="5"/>
+      <!-- cycle 3 -->
+      <path d="M230 82 V132 H272 V82 H290" stroke="#8a92a3" stroke-width="4"/>
+      <path d="M290 82 H312" stroke="#ffb703" stroke-width="5"/>
+      <!-- cycle 4: less deep, longer REM -->
+      <path d="M312 82 V108 H340 V82 H364" stroke="#8a92a3" stroke-width="4"/>
+      <path d="M364 82 H396" stroke="#ffb703" stroke-width="5"/>
+    </g>
+
+    <!-- the dream markers: tiny stars above each REM stretch -->
+    <g fill="#e0a004">
+      <g transform="translate(160 70)">
+        <path d="M0 -4 L1.4 -1.4 L4 0 L1.4 1.4 L0 4 L-1.4 1.4 L-4 0 L-1.4 -1.4 Z"/>
+      </g>
+      <g transform="translate(223 70)">
+        <path d="M0 -4 L1.4 -1.4 L4 0 L1.4 1.4 L0 4 L-1.4 1.4 L-4 0 L-1.4 -1.4 Z"/>
+      </g>
+      <g transform="translate(301 70)">
+        <path d="M0 -4 L1.4 -1.4 L4 0 L1.4 1.4 L0 4 L-1.4 1.4 L-4 0 L-1.4 -1.4 Z"/>
+      </g>
+      <g transform="translate(380 70)">
+        <path d="M0 -4.5 L1.6 -1.6 L4.5 0 L1.6 1.6 L0 4.5 L-1.6 1.6 L-4.5 0 L-1.6 -1.6 Z"/>
+      </g>
+    </g>
+
+    <!-- a little moon walking through the night -->
+    <g>
+      <circle r="9" fill="#ffdf6b" stroke="#21242b" stroke-width="3"/>
+      <path d="M-2 -4 A4.5 4.5 0 1 0 4 1 A3.6 3.6 0 0 1 -2 -4" fill="none" stroke="#21242b" stroke-width="1.6"/>
+      <animateMotion dur="7s" repeatCount="indefinite"
+        path="M52 132 H86 V82 H116 V132 H150 V82 H158 H162 V132 H206 V82 H216 H230 V132 H272 V82 H290 H312 V108 H340 V82 H364 H396"/>
+    </g>
+
+    <!-- time axis -->
+    <line x1="52" y1="160" x2="404" y2="160" stroke="#21242b" stroke-width="2.5"/>
+    <g font-size="10" fill="#9aa3ad">
+      <text x="44"  y="176">23:00</text>
+      <text x="128" y="176">01:00</text>
+      <text x="212" y="176">03:00</text>
+      <text x="296" y="176">05:00</text>
+      <text x="376" y="176">07:00</text>
+    </g>
+    <g stroke="#21242b" stroke-width="1.5">
+      <line x1="52"  y1="160" x2="52"  y2="165"/>
+      <line x1="136" y1="160" x2="136" y2="165"/>
+      <line x1="220" y1="160" x2="220" y2="165"/>
+      <line x1="304" y1="160" x2="304" y2="165"/>
+      <line x1="396" y1="160" x2="396" y2="165"/>
+    </g>
+  </g>
+</svg>

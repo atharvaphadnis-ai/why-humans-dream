@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- the mascot: a sleepy little brain in a nightcap, used in nav, hero cards and favicon -->
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfcaf7"/>
+      <stop offset="100%" stop-color="#a9a1ef"/>
+    </linearGradient>
+  </defs>
+
+  <!-- gentle breathing -->
+  <g>
+    <animateTransform attributeName="transform" type="scale"
+      values="1 1; 1.03 0.97; 1 1" dur="3.2s" repeatCount="indefinite" additive="sum"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; -1.8 1.8; 0 0" dur="3.2s" repeatCount="indefinite"/>
+
+    <!-- the brain blob -->
+    <path d="M20 70 Q19 44 44 38 Q54 22 76 31 Q100 33 102 56 Q104 78 80 85 Q62 95 40 88 Q21 87 20 70 Z"
+          fill="url(#bg1)" stroke="#21242b" stroke-width="4" stroke-linejoin="round"/>
+    <!-- folds -->
+    <g fill="none" stroke="#7d74d8" stroke-width="3" stroke-linecap="round">
+      <path d="M34 48 Q42 44 48 50 Q54 55 46 58"/>
+      <path d="M62 40 Q70 42 68 50"/>
+      <path d="M84 48 Q92 52 86 58 Q80 62 74 58"/>
+      <path d="M56 76 Q64 72 72 78"/>
+    </g>
+
+    <!-- closed eyes -->
+    <g fill="none" stroke="#21242b" stroke-width="3.4" stroke-linecap="round">
+      <path d="M42 64 Q46.5 68 51 64"/>
+      <path d="M67 64 Q71.5 68 76 64"/>
+    </g>
+    <!-- tiny smile -->
+    <path d="M54 76 Q59 80 64 76" fill="none" stroke="#21242b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- nightcap -->
+  <path d="M40 40 Q58 12 86 24" fill="none" stroke="#5457d6" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="88" cy="24" r="6" fill="#ffb703" stroke="#21242b" stroke-width="3"/>
+
+  <!-- rising zzz -->
+  <g font-family="Arial, sans-serif" font-style="italic" font-weight="bold" fill="#9aa0d0">
+    <text x="98" y="52" font-size="13">z
+      <animate attributeName="y" values="52;46;52" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".4;1;.4" dur="2.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="106" y="40" font-size="10">z
+      <animate attributeName="y" values="40;35;40" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".3;.9;.3" dur="2.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="111" y="30" font-size="8">z
+      <animate attributeName="y" values="30;26;30" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".25;.8;.25" dur="1.9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
